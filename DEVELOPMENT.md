@@ -1,6 +1,6 @@
 # Working on this fork
 
-This is a fork of [sourcegit-scm/sourcegit](https://github.com/sourcegit-scm/sourcegit)
+This is a fork of [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit)
 carrying history-view features the upstream project does not have. Upstream lands
 around 28 commits a week, so everything below exists for one reason: to keep taking
 their work without fighting for it.

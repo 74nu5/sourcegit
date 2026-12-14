@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Fork of [sourcegit-scm/sourcegit](https://github.com/sourcegit-scm/sourcegit): a Git
+Fork of [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit): a Git
 GUI in C# on Avalonia, cross-platform. This fork adds history-view features upstream
 does not have.
 
@@ -79,7 +79,7 @@ Pull requests to upstream target `develop`, never `master`.
 
 ## Upstream relations
 
-Issue [#2649](https://github.com/sourcegit-scm/sourcegit/issues/2649) proposes the lane
+Issue [#2649](https://github.com/sourcegit-org/sourcegit/issues/2649) proposes the lane
 drift fix upstream. The maintainer first rejected the comparison screenshot, then on
 4 September 2026 answered the substance: a separate column for references is "a waste
 of space in most cases", and the existing highlighting modes already let a branch be

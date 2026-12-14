@@ -8,7 +8,7 @@ jobs:
   notify-homebrew:
     # The Homebrew tap belongs to the upstream project; a fork publishing a release of
     # its own has no business poking it.
-    if: github.repository == 'sourcegit-scm/sourcegit'
+    if: github.repository == 'sourcegit-org/sourcegit'
     runs-on: ubuntu-latest
     steps:
       - name: Notify Homebrew tap

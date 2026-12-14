@@ -43,7 +43,7 @@ jobs:
 
       - name: Fetch upstream
         run: |
-          git remote add upstream https://github.com/sourcegit-scm/sourcegit.git
+          git remote add upstream https://github.com/sourcegit-org/sourcegit.git
           git fetch upstream develop --quiet
 
       - name: How far behind
@@ -88,7 +88,7 @@ jobs:
 
             const title = `Fork drifting: ${what}`;
             const body = [
-              `We are **${behind} commit(s)** behind \`sourcegit-scm/sourcegit@develop\`, and ${what}.`,
+              `We are **${behind} commit(s)** behind \`sourcegit-org/sourcegit@develop\`, and ${what}.`,
               ``,
               `Run locally to see it:`,
               ``,
@@ -144,7 +144,7 @@ jobs:
       - name: Newest tag on each side
         id: tags
         run: |
-          upstream=https://github.com/sourcegit-scm/sourcegit.git
+          upstream=https://github.com/sourcegit-org/sourcegit.git
 
           # vYYYY.NN only. Upstream tags nothing else today, but a stray tag
           # would otherwise be read as a release and announced as one.
@@ -174,7 +174,7 @@ jobs:
         run: |
           # Fetched by name, so it cannot collide with ours: ours all have a suffix.
           git fetch --no-tags --quiet \
-            https://github.com/sourcegit-scm/sourcegit.git \
+            https://github.com/sourcegit-org/sourcegit.git \
             tag "${{ steps.tags.outputs.theirs }}"
 
           if git merge-base --is-ancestor "${{ steps.tags.outputs.theirs }}" HEAD; then
@@ -211,7 +211,7 @@ jobs:
             }
 
             const body = [
-              `\`sourcegit-scm/sourcegit\` published **${theirs}**. Our newest release is \`${ours}\`.`,
+              `\`sourcegit-org/sourcegit\` published **${theirs}**. Our newest release is \`${ours}\`.`,
               ``,
               carried
                 ? `\`main\` already contains that tag, so the next release can be cut as it stands.`

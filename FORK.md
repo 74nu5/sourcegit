@@ -1,6 +1,6 @@
 # What this fork adds
 
-This is a fork of [SourceGit](https://github.com/sourcegit-scm/sourcegit), rebased onto
+This is a fork of [SourceGit](https://github.com/sourcegit-org/sourcegit), rebased onto
 every upstream release. Its versions follow upstream's and add a suffix:
 `v2026.21-3b.3` is the third release of this fork built on upstream `v2026.21`.
 

@@ -1,7 +1,7 @@
 #Requires -Version 7.0
 <#
 .SYNOPSIS
-    Rebases this fork on top of sourcegit-scm/sourcegit and checks nothing broke.
+    Rebases this fork on top of sourcegit-org/sourcegit and checks nothing broke.
 
 .DESCRIPTION
     Upstream lands roughly 28 commits a week. Rebasing often is what keeps this fork
@@ -48,7 +48,7 @@ $branch = git rev-parse --abbrev-ref HEAD
 if ($branch -eq "HEAD") { Die "Detached HEAD. Check out the fork branch first." }
 
 if (-not (git remote | Where-Object { $_ -eq $Upstream })) {
-    Die "No '$Upstream' remote. Add it with:`n    git remote add $Upstream https://github.com/sourcegit-scm/sourcegit.git"
+    Die "No '$Upstream' remote. Add it with:`n    git remote add $Upstream https://github.com/sourcegit-org/sourcegit.git"
 }
 
 # ---------------------------------------------------------------- how far behind
