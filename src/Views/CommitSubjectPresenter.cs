@@ -130,9 +130,9 @@ namespace SourceGit.Views
             // The lane colours are rebuilt whenever the theme changes, so resolve the brush
             // here instead of through a binding that would keep the previous theme's colour.
             var stripeColor = GraphColor;
-            if (ShowBranchStripe && stripeColor >= 0 && stripeColor < Models.CommitGraph.Pens.Count)
+            if (ShowBranchStripe && stripeColor >= 0)
             {
-                var brush = Models.CommitGraph.Pens[stripeColor].Brush;
+                var brush = Models.CommitGraph.GetPen(stripeColor).Brush;
                 if (brush != null)
                     context.FillRectangle(brush, new Rect(0, 3, 2, Math.Max(0, Bounds.Height - 6)));
             }

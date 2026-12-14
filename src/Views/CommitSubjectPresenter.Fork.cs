@@ -13,8 +13,8 @@ namespace SourceGit.Views
             AvaloniaProperty.Register<CommitSubjectPresenter, int>(nameof(GraphColor), -1);
 
         /// <summary>
-        ///     Index in <see cref="Models.CommitGraph.Pens"/> of the lane this commit sits on,
-        ///     or -1 when it is unknown.
+        ///     The colour, as <see cref="Models.CommitGraph.GetPen"/> takes it, of the lane
+        ///     this commit sits on, or -1 when it is unknown.
         /// </summary>
         public int GraphColor
         {
